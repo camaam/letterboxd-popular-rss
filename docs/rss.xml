@@ -4,7 +4,7 @@
   <title>RT Certified Fresh - Newest In Theaters</title>
   <description></description>
   <link>https://www.rottentomatoes.com/browse/movies_in_theaters/critics:certified_fresh~sort:newest</link>
-  <lastBuildDate>Fri, 18 Dec 2026 12:12:58 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 21:42:14 GMT</lastBuildDate>
   <item>
     <title><![CDATA[ Dune: Part Three (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/dune_part_three</link>
@@ -14,11 +14,6 @@
     <title><![CDATA[ La Gradiva (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/la_gradiva</link>
     <guid isPermaLink="false">La Gradiva (2026)</guid>
-  </item>
-  <item>
-    <title><![CDATA[ The Debut (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/the_debut_2026</link>
-    <guid isPermaLink="false">The Debut (2026)</guid>
   </item>
   <item>
     <title><![CDATA[ Ink (2026) ]]></title>
@@ -81,14 +76,14 @@
     <guid isPermaLink="false">Minotaur (2026)</guid>
   </item>
   <item>
-    <title><![CDATA[ Wild Horse Nine (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/wild_horse_nine</link>
-    <guid isPermaLink="false">Wild Horse Nine (2026)</guid>
-  </item>
-  <item>
     <title><![CDATA[ Godzilla Minus Zero (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/godzilla_minus_zero</link>
     <guid isPermaLink="false">Godzilla Minus Zero (2026)</guid>
+  </item>
+  <item>
+    <title><![CDATA[ Wild Horse Nine (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/wild_horse_nine</link>
+    <guid isPermaLink="false">Wild Horse Nine (2026)</guid>
   </item>
   <item>
     <title><![CDATA[ Mouse (2026) ]]></title>
@@ -109,6 +104,11 @@
     <title><![CDATA[ Clayface (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/clayface</link>
     <guid isPermaLink="false">Clayface (2026)</guid>
+  </item>
+  <item>
+    <title><![CDATA[ Wildwood (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/wildwood</link>
+    <guid isPermaLink="false">Wildwood (2026)</guid>
   </item>
 </channel>
 </rss>
